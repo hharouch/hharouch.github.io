@@ -175,21 +175,7 @@ Text significa que va més enllà del text, imatges, videos, enllaços, gifts, s
     <p class="lead">Sánchez-Bravo, P., Martínez-Tomé, J., Hernández, F., Sendra, E., & Noguera-Artiaga, L. (2023). Conventional vs. organic: 
       Evaluation of nutritional, functional and sensory quality of Citrus limon. Foods, 12(23), Artículo 4304.<a href="https://doi.org/10.3390/foods12234304"> [cite: 1] </a>
       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-    // Mode clar/fosc amb canvi d'icona
-    const themeToggle = document.getElementById('themeToggle');
-    const themeIcon = themeToggle.querySelector('i');
-
-    themeToggle.addEventListener('click', () => {
-      if (document.body.getAttribute('data-bs-theme') === 'dark') {
-        document.body.setAttribute('data-bs-theme', 'light');
-        themeIcon.classList.remove('fa-sun');
-        themeIcon.classList.add('fa-moon');
-      } else {
-        document.body.setAttribute('data-bs-theme', 'dark');
-        themeIcon.classList.remove('fa-moon');
-        themeIcon.classList.add('fa-sun');
-   <img src="taula2.png"> 
+       <img src="taula2.png"> 
      <p>La tabla que es mostra a continuació, son les dades estadístiques de la mandarina ecològica VS orgànica. Com es pot observar
 són diferents i significa que la mandarina ecològica té més VitaminA C que la convencional.</p>
   <img src="taula3.png"> 
@@ -205,6 +191,20 @@ són diferents i significa que la mandarina ecològica té més VitaminA C que l
   <p>Com es pot veure jo ja sabia les dades correctes i li vaig demanar igualment per veure si s'ho inventava o no, com podeu
   veure s'ha equivocat i m'ha donat una dada que s'ha inventat i ho ha admès al principi, però finalment ha dit que a sigut error de la seva part
   i m'ha donat la dades correctes.</p>
+  <script>
+    // Mode clar/fosc amb canvi d'icona
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = themeToggle.querySelector('i');
+
+    themeToggle.addEventListener('click', () => {
+      if (document.body.getAttribute('data-bs-theme') === 'dark') {
+        document.body.setAttribute('data-bs-theme', 'light');
+        themeIcon.classList.remove('fa-sun');
+        themeIcon.classList.add('fa-moon');
+      } else {
+        document.body.setAttribute('data-bs-theme', 'dark');
+        themeIcon.classList.remove('fa-moon');
+        themeIcon.classList.add('fa-sun');
      
         }
     });
